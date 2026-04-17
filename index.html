@@ -1,21 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação - Lucas Pastro Zambelli</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>Buscar Dados</h1>
-<button onclick="buscarDados()">Buscar</button>
+    <div class="container">
+        <h1>Buscar Dados</h1>
+        <p class="subtitle">Aplicação de Resgate - 3º Ano</p>
+        
+        <button id="btn-buscar">Carregar Registros</button>
 
-<ul id="lista"></ul>
+        <div id="lista-posts" class="grid-posts">
+            </div>
+    </div>
 
-<script>
-function buscarDados(){
-  fetch("https://jsonplaceholder.typicode.com/post")
-    .then(res => res.json())
-    .then(dados => {
-      let lista = document.getElementById("lista")
-      lista.innerHTML = dados.map(item => `<li>${item.title}</li>`)
-    })
-
-</script>
-
+    <script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,75 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    color: #1a73e8;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #5f6368;
+    margin-bottom: 30px;
+}
+
+#btn-buscar {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    font-weight: bold;
+}
+
+#btn-buscar:hover {
+    background-color: #1557b0;
+    transform: translateY(-2px);
+}
+
+.grid-posts {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Sistema de Cards Personalizados */
+.post-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-left: 6px solid #1a73e8;
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+.post-card:hover {
+    transform: scale(1.05);
+}
+
+.post-card h3 {
+    margin-top: 0;
+    color: #202124;
+    font-size: 1.1rem;
+    text-transform: capitalize;
+}
+
+.post-card p {
+    color: #4b4b4b;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
